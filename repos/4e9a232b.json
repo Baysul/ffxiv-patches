@@ -11954,8 +11954,8 @@
       "sources": {
         "cdn": {
           "url": "http://patch-dl.ffxiv.com/game/4e9a232b/D2026.10.29.0000.0000.patch",
-          "status": "alive",
-          "checked": "2026-12-05T13:37:36Z"
+          "status": "dead",
+          "checked": "2026-12-06T13:50:04Z"
         }
       },
       "discovered": {
@@ -11971,8 +11971,8 @@
       "sources": {
         "cdn": {
           "url": "http://patch-dl.ffxiv.com/game/4e9a232b/D2026.11.02.0000.0000.patch",
-          "status": "alive",
-          "checked": "2026-12-05T13:37:36Z"
+          "status": "dead",
+          "checked": "2026-12-06T13:50:04Z"
         }
       },
       "discovered": {

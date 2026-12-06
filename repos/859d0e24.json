@@ -3808,8 +3808,8 @@
       "sources": {
         "cdn": {
           "url": "http://patch-dl.ffxiv.com/game/ex3/859d0e24/D2026.11.03.0000.0000.patch",
-          "status": "alive",
-          "checked": "2026-12-05T13:38:01Z"
+          "status": "dead",
+          "checked": "2026-12-06T13:50:34Z"
         }
       },
       "discovered": {
