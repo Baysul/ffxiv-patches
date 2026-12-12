@@ -2900,8 +2900,8 @@
       "sources": {
         "cdn": {
           "url": "http://patch-dl.ffxiv.com/game/ex5/6cfeab11/D2026.11.02.0000.0000.patch",
-          "status": "alive",
-          "checked": "2026-12-10T20:01:06Z"
+          "status": "dead",
+          "checked": "2026-12-12T19:57:03Z"
         }
       },
       "discovered": {
